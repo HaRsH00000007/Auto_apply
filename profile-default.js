@@ -1,6 +1,5 @@
-// Built-in default profile for LinkedIn Auto Apply.
-// Anything edited in the side panel is saved to chrome.storage and overrides these values;
-// fields left empty in the panel fall back to what is here.
+// Optional built-in defaults for the Auto Apply profile. Values here only prefill empty fields of
+// the first-run setup screen in the side panel; what you save there (chrome.storage) is what is used.
 window.AA_DEFAULT_PROFILE = {
   firstName: 'Harsh',
   lastName: 'Singh',
