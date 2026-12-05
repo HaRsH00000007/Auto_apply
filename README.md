@@ -389,20 +389,6 @@ the LLM only answers single form questions.
 | "started debugging this browser" bar | Expected on Indeed – real mouse clicks are sent via `chrome.debugger` |
 | Changes to the code don't show up | Reload the extension in `chrome://extensions` and reopen the side panel |
 
-## Checks (CI)
-
-Every push and pull request runs `.github/workflows/ci.yml` on GitHub Actions. It checks that every
-`.js` file parses, that `manifest.json` is valid and every file it (or an HTML page, or a script
-injected by name) references exists, and that no merge-conflict markers are left behind. Run the
-same checks locally before pushing (Node.js 18+):
-
-```bash
-node .github/scripts/check.mjs
-```
-
-The checks cannot test real applications – that needs a logged-in Chrome, Ollama and the live job
-sites – so still do a dry run after pulling new code.
-
 ## Credits
 
 Based on [Unlucko/ollama-browser-agent](https://github.com/Unlucko/ollama-browser-agent);
